@@ -15,5 +15,14 @@ pip3 install -e .
 
 UAVScenes / CityNav / motionscape ICLR 2026 /
 
+#Rotor Py
 
+python -m venv .venv 
+
+pip install -r requirements.txt -> python 3.10
+
+pip install rotorpy
+pip install rotorpy.[learning]
+
+cd /caminho/para/sua/instalacao/do/rotorpy/examples
 
